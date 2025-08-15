@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GS Bronze - Agendamento</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>GS Bronze</h1>
+    <p>Agende seu bronzeamento!</p>
+  </header>
+
+  <main>
+    <form id="agendamentoForm">
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" required>
+
+      <label for="data">Data:</label>
+      <input type="date" id="data" name="data" required>
+
+      <label for="horario">Horário:</label>
+      <input type="time" id="horario" name="horario" required>
+
+      <label for="servico">Serviço:</label>
+      <select id="servico" name="servico" required>
+        <option value="Bronzeamento Natural">Bronzeamento Natural</option>
+        <option value="Bronzeamento Artificial">Bronzeamento Artificial</option>
+        <option value="Bronze Ajato">Bronze Ajato</option>
+        <option value="Bronze Redux">Bronze Redux</option>
+      </select>
+
+      <button type="submit">Reservar</button>
+    </form>
+    <p id="status"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
